@@ -52,7 +52,7 @@ Text is considered to "look" like a link if:
 For example:
 
 ```
-spamsite.com.au --> spamsite\.com(?:\.au)
+spamsite.com.au --> spamsite\.com(?:\.au)?
 ```
 
 This allows both `spamsite.com` and `spamsite.com.au` to be matched from the one regex.
